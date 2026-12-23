@@ -20,7 +20,7 @@ Therefore, I am actively collaborating with
 cold-atom experts to explore **interdisciplinary connections** between these two fields, which lie at opposite
 ends of the energy scale.
 
-Below you can find more information about the research projects at my group.
+Below you can find more information about the research projects in my group.
 
 <!-- pages/projects.md -->
 <div class="projects">

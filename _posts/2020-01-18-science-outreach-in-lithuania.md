@@ -23,6 +23,6 @@ on my Lithuanian translations of technical jargon. However, in the future I will
 my talk accessible to non-Lithuanian speakers working at or visiting Vilnius University.
 
 Finally, on Wednesday, Jan 15th I visited my former high school **Gabija** in Mažeikiai.
-Here, I was greeted by a large audience of 16-19 old schoolgoers. Although a bit tired of loud talking
-(>I decided against using a mic), I was happy to answer a variety of questions about CERN and my work as a scientist.
+Here, I was greeted by a large audience of 16- to 19-year-old schoolgoers. Although a bit tired of loud talking
+(I decided against using a mic), I was happy to answer a variety of questions about CERN and my work as a scientist.
 Afterward, I was given a tour of the school by the deputy head and my former physics teacher.

@@ -9,11 +9,11 @@ title: Doing physics research from home
 ---
 
 Today is Easter. Today is also a month since the last time I was at CERN and met
-my colleagues in person. Like the rest of the world, CERN is in a safe mode with
+my colleagues in person. Like the rest of the world, CERN is in a safe mode
 and the site is shut down to non-essential activities, which means the majority of personnel is staying at home.
 For me, this is just across the border in a French village.
 
-Being a theoretical physicist is one of these few occupations, which can be practiced
+Being a theoretical physicist is one of those few occupations, which can be practiced
 confined in one's house or even
 in one's body, as was the case for Prof. Stephen Hawking. So, for me moving to
 teleworking was relatively easy. Our group quickly switched to virtual

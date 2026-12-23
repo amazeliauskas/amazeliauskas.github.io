@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Made the new version of the website public. Note, that it is still under construction. There is a backlog of blog posts to write. :)
+Made the new version of the website public. Note that it is still under construction. There is a backlog of blog posts to write. :)

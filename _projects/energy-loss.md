@@ -9,7 +9,7 @@ category: current
 related_publications: true
 ---
 
-Perhaps the greatest challenge to the consistent understanding of QCD matter formation is the disappearance of the observable energy loss of high momentum hadrons in small collisions systems. As the number of participant nucleons in peripheral lead-lead collisions reduces to order 10, the hadronic and
+Perhaps the greatest challenge to the consistent understanding of QCD matter formation is the disappearance of the observable energy loss of high momentum hadrons in small collision systems. As the number of participant nucleons in peripheral lead-lead collisions reduces to order 10, the hadronic and
 jet nuclear modification factors approach unity. The large systematic uncertainties are preventing an
 accurate determination of energy loss in centrality selected collisions. However inclusive oxygen-oxygen
 (OO) collisions planned in the run 3 of LHC are free from such systematic uncertainties.

@@ -18,7 +18,7 @@ any future plans. Next, we had the pleasure of listening to the presentation by
 Mario Pimenta from Portugal. Mario is the director of LIP --- Portuguese particle laboratory
 and he gave a short account of how LIP and the particle physics community was created in Portugal,
 nearly 40 years ago. Portugal's experience is relevant to Lithuania, where particle physics
-was almost nearly non-existent before Lithuania joined CERN in 2018.
+was almost non-existent before Lithuania joined CERN in 2018.
 
 After the guest's presentation, we started the discussion of particle physics
 in Lithuania. It was particularly welcoming that representatives from Foreign and Education

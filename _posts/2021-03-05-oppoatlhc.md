@@ -2,7 +2,7 @@
 layout: post
 title: OppOatLHC
 date: 2021-03-05 08:00:00
-description: Just five months after it began, it is the wrap-uptime for one of most exciting scientific adventures of my career so far---my first organized physics workshop Opportunities of OO and pO collisions at the LHC or **OppOatLHC** for short.
+description: Just five months after it began, it is the wrap-up time for one of the most exciting scientific adventures of my career so far---my first organized physics workshop Opportunities of OO and pO collisions at the LHC or **OppOatLHC** for short.
 tags: CERN
 caption: Giving a workshop summary talk at LHC Committee open session
 thumbnail: assets/img/posts/oppoatLHC.jpg

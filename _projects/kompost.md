@@ -10,7 +10,7 @@ related_publications: true
 ---
 
 Extracting the QGP medium properties, like shear or bulk viscosities, is the primary goal of
-heavy-ion research. However choice of initial conditions for the hydrodynamical evolution of
+heavy-ion research. However, the choice of initial conditions for the hydrodynamical evolution of
 the plasma is the main source of model uncertainties. Therefore the first principle modelling of
 initial gauge fields, or multi-parameter model-to-data fits have been very important for the
 progress of the field. However, until recently none of the approaches included the pre-equilibrium

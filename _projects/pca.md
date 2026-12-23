@@ -18,4 +18,4 @@ In my PhD work I employed the **Principal Component Analysis** (PCA) to study th
 PCA identifies the collective fluctuations in the signal responsible for most of the variance in the data,
 so called **principal components**. We identified such dominant components (**leading** and **subleading flows**) in momentum resolved flow harmonic observables. Our work has been followed by
 several experimental searches and theoretical studies confirming our findings and emphasizing the relevance of subleading flows in studying the small scale structure in heavy-ion
-collisions
+collisions.

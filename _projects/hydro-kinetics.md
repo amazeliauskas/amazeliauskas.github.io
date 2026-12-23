@@ -14,7 +14,7 @@ However, **thermal fluctuations** have been so far neglected in most of
 heavy-ion model studies, because of difficulty of implementing stochastic noise in hydrodynamic
 simulations.
 
-A novel approach in describing effect of **hydrodynamic fluctuations** has been pioneered in our
+A novel approach in describing the effect of **hydrodynamic fluctuations** has been pioneered in our
 papers on **hydro-kinetics**, where we derived deterministic evolution equations for the **two-point
 correlation functions** of fluid fields, which are equivalent to
 nonlinear hydrodynamics with noise {% cite Akamatsu:2016llw Akamatsu:2017rdu %}. We used the hydro-kinetic equations to analyse thermal fluctuations

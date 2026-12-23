@@ -21,7 +21,7 @@ scrutinise Bayesian approaches to MHO estimation and systematically study the pe
 We extend the framework in two significant ways {% cite Duhr:2021mfd%}. First, we define a new model that allows for asymmetric
 probability distributions. Second, we introduce a prescription to incorporate information on
 perturbative scales without interpreting them as hidden model parameters. We clarify how
-the two scale prescriptions bias the result towards specific scale choice, and we discuss and
+the two scale prescriptions bias the result towards specific scale choices, and we discuss and
 compare different Bayesian MHO estimates among themselves and to the traditional scale
 variation approach. Finally, we provide a practical prescription of how existing perturbative results at the standard scale variation points can be converted to 68%/95% credibility
 intervals in the Bayesian approach using the new public code MiHO.

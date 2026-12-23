@@ -8,7 +8,7 @@ thumbnail: assets/img/posts/blackboard.jpg
 title: From discussion to publication
 ---
 
-Today is a publication day! Our companion's papers (short[^1] and long[^2]) just appeared on [arXiv](https://en.wikipedia.org/wiki/ArXiv).
+Today is a publication day! Our companion papers (short[^1] and long[^2]) just appeared on [arXiv](https://en.wikipedia.org/wiki/ArXiv).
 
 In this work, we discuss how collisions of oxygen nuclei could be used to discover
 an important signature of the formation of very hot and dense nuclear matter even in very small collision systems.
@@ -18,7 +18,7 @@ lose a fraction of their energy trying to pass through. However, in smaller coll
 I am immensely proud of and excited about these papers. There are several reasons why this work is special to me.
 First, these papers are a result of a great collaboration with my fellow CERN scientists. It all started late last year when we decided to replace the usual coffee talk with some serious scientific discussion. From the original questions to the final results, it took us just over half a year. It might look relatively long, however, this project is special, because it was not a continuation of an ongoing work. Rather, we identified an important existing problem in our understanding and attempted to solve it.
 
-Second, for me, this project required stepping out of my usual comfort zone and picking up completely new techniques. It helped immensely that [CERN Theoretical Physics Department](https://th-dep.web.cern.ch/people) has many experts I could turn to for advice. In fact, one member of our team members does not normally work on heavy-ion physics, but their expertise was invaluable to the project. All around, it was a great team effort with all of us helping each other.
+Second, for me, this project required stepping out of my usual comfort zone and picking up completely new techniques. It helped immensely that [CERN Theoretical Physics Department](https://th-dep.web.cern.ch/people) has many experts I could turn to for advice. In fact, one of our team members does not normally work on heavy-ion physics, but their expertise was invaluable to the project. All around, it was a great team effort with all of us helping each other.
 
 Finally, I believe that our papers make a very concrete (experimental) proposal of how to address an existing
 problem and a careful theoretical calculation to back it up. The very idea that my work might have a direct
