@@ -2,7 +2,7 @@
 layout: my_project
 title: Machine learning in heavy-ion collisions
 caption: Initial state perturbations giving rise to subleading triangular flows
-img: pca.png
+img: assets/img/projects/pca.png
 importance: 1
 category: past
 related_publications: true

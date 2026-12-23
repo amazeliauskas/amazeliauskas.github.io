@@ -1,0 +1,10 @@
+---
+layout: post
+---
+{% comment %} Blog post that opens with its thumbnail and caption; everything else comes from the theme's post layout. {% endcomment %}
+{% if page.thumbnail %}
+  {% assign banner_alt = page.caption | default: page.title | escape %}
+  {% include figure.liquid loading="eager" path=page.thumbnail class="img-fluid rounded" alt=banner_alt caption=page.caption %}
+{% endif %}
+
+{{ content }}

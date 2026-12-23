@@ -2,7 +2,7 @@
 caption: A view from a 'new' office window
 date: "2020-04-12 09:00:01"
 description: Today is Easter.
-layout: post
+layout: illustrated_post
 tags: CERN
 thumbnail: assets/img/posts/home_office.jpg
 title: Doing physics research from home

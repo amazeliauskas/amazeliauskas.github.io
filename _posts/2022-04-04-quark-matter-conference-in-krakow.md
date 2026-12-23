@@ -2,7 +2,7 @@
 caption: Lithuanian contingent at QM2022
 date: 2022-04-04 00:00:00
 description: From the 4th to 10th of April, 2022 the XXIX Quark Matter conference took place in Krakow, Poland.
-layout: post
+layout: illustrated_post
 tags: emmy
 thumbnail: assets/img/posts/QM_2022.jpg
 title: Quark Matter conference in Krakow

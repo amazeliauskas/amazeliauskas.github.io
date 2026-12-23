@@ -2,7 +2,7 @@
 caption: The sorely missed view from the real office
 date: "2020-04-19 21:41:01"
 description: On May 18 CERN has initiated a gradual restart of operations.
-layout: post
+layout: illustrated_post
 tags: CERN
 thumbnail: assets/img/posts/cern_office.jpg
 title: Remote talks and reopening

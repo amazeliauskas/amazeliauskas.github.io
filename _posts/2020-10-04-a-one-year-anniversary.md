@@ -2,7 +2,7 @@
 caption: A theoretical physicist in his natural environment
 date: "2020-10-04 08:00:00"
 description: October 1st marked my first year work anniversary at CERN.
-layout: post
+layout: illustrated_post
 tags: CERN
 thumbnail: assets/img/posts/profile_2020.jpg
 title: A one year anniversary

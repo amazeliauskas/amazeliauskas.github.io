@@ -1,0 +1,23 @@
+{% comment %}
+  Latest posts with date, image and summary. Parameter: limit.
+  The summary is the post's `description`; _plugins/post-summary.rb fills it in when a post has none.
+{% endcomment %}
+{% assign teaser_limit = include.limit | default: 3 %}
+{% for post in site.posts limit: teaser_limit %}
+  {% assign post_url = post.redirect | default: post.url %}
+  {% unless post_url contains '://' %}{% assign post_url = post_url | relative_url %}{% endunless %}
+  <div class="post-teaser">
+    <div>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %d, %Y' }}</time>
+      {% if post.thumbnail %}
+        <a href="{{ post_url }}" tabindex="-1" aria-hidden="true">
+          {%- include figure.liquid path=post.thumbnail sizes="(min-width: 576px) 200px, 35vw" alt="" loading="lazy" -%}
+        </a>
+      {% endif %}
+    </div>
+    <div>
+      <a class="news-title" href="{{ post_url }}">{{ post.title }}</a>
+      {{ post.description | markdownify }}
+    </div>
+  </div>
+{% endfor %}

@@ -1,0 +1,119 @@
+/* Team page cards (used by _layouts/team.liquid). Colors follow the theme's light/dark tokens. */
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.team .team-card {
+  flex: 0 0 100%;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .team .team-card {
+    flex-basis: calc((100% - 2rem) / 3);
+  }
+}
+
+.team-photo {
+  padding: 0.75rem 1.25rem;
+  background-color: rgba(128, 128, 128, 0.08);
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.team-photo figure {
+  margin: 0 0 1rem;
+}
+
+.team .team-card .card-title {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.team-card .card-title a {
+  color: inherit;
+}
+
+.team .team-card .card-text {
+  color: var(--global-text-color-light);
+  font-size: 0.9rem;
+}
+
+.thesis-title {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  opacity: 0.8;
+}
+
+button.thesis-title {
+  cursor: pointer;
+}
+
+button.thesis-title:hover,
+button.thesis-title:focus-visible {
+  color: var(--global-theme-color);
+  opacity: 1;
+}
+
+.team-contact {
+  margin-top: 0.5rem;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.team-contact a {
+  color: var(--global-text-color);
+}
+
+.team-contact a:hover {
+  color: var(--global-theme-color);
+}
+
+.thesis-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(800px, 90vw);
+  height: fit-content;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 2rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  background-color: var(--global-bg-color);
+  color: var(--global-text-color);
+}
+
+.thesis-dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.thesis-dialog h4 {
+  padding-right: 2.5rem;
+}
+
+.thesis-close {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  width: 35px;
+  height: 35px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.thesis-close:hover {
+  background-color: var(--global-divider-color);
+}

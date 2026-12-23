@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: illustrated_post
 title: Light ion workshop at CERN
 date: 2024-11-17 11:01:00
 description: November 11-15, 2024, I and my group (Adam, Fabian and Jannis) attended CERN TH workshop on Light ion collisions at the LHC.

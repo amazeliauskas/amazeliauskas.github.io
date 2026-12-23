@@ -2,7 +2,7 @@
 caption: LPPM2022 group photo
 date: 2022-04-11 00:00:00
 description: On the 11th of April, 2022 around 30 Lithuanian scientists with interest in particle physics gathered virtually for the second time in Lithuanian Particle Physics Meeting
-layout: post
+layout: illustrated_post
 tags: LPPM outreach
 thumbnail: assets/img/posts/LPPM_2022.jpg
 title: Second Lithuanian Particle Physics Meeting

@@ -2,7 +2,7 @@
 caption: Giving a talk at Theoretical Physics and Astronomy Institute
 date: 2020-01-18 13:51:01
 description: During my long vacations in Lithuania, I decided to do some science outreach and I gave three presentations on my work at **CERN**.
-layout: post
+layout: illustrated_post
 tags: outreach
 thumbnail: assets/img/posts/itpa_2020.jpg
 title: Science outreach in Lithuania

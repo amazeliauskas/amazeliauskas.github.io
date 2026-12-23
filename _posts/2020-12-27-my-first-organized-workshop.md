@@ -5,7 +5,7 @@ date: "2020-12-27 08:00:00"
 description: One month ago my CERN colleagues Jasmine Brewer, Wilke van der Schee
   and I launched the organization of our first big scientific event---a physics workshop
   to discuss the future opportunities with oxygen ions at the LHC.
-layout: post
+layout: illustrated_post
 tags: CERN
 thumbnail: assets/img/posts/OOatLHC.jpg
 title: My first organized workshop

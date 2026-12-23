@@ -1,0 +1,54 @@
+<div class="card hoverable team-card">
+  <div class="team-photo">
+    {% assign photo_path = member.image | prepend: 'assets/img/people/' %}
+    {% if member.image_circular %}
+      {% assign photo_class = 'img-fluid z-depth-1 rounded-circle' %}
+    {% else %}
+      {% assign photo_class = 'img-fluid z-depth-1 rounded' %}
+    {% endif %}
+    {% if member.url %}<a href="{{ member.url | relative_url }}">{% endif %}
+    {% include figure.liquid loading="eager" path=photo_path class=photo_class sizes="(min-width: 768px) 260px, 90vw" alt=member.name %}
+    {% if member.url %}</a>{% endif %}
+  </div>
+
+  <div class="card-body">
+    <h4 class="card-title">
+      {% if member.url %}
+        <a href="{{ member.url | relative_url }}">{{ member.name }}</a>
+      {% else %}
+        {{ member.name }}
+      {% endif %}
+    </h4>
+    <div class="card-text">
+      <div>{{ member.description }}</div>
+      {% if member.thesis.abstract %}
+        <button type="button" class="thesis-title" data-thesis="{{ thesis_id }}">{{ member.thesis.title }}</button>
+      {% elsif member.thesis %}
+        <div class="thesis-title">{{ member.thesis.title }}</div>
+      {% endif %}
+      {% if member.from %}
+        <div>{{ member.from }} &mdash; {{ member.to }}</div>
+      {% endif %}
+    </div>
+    {% if member.social and member.email %}
+      <div class="team-contact">
+        <a href="mailto:{{ member.email | encode_email }}" title="email" aria-label="Email {{ member.name }}"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    {% endif %}
+  </div>
+</div>
+
+{% if member.thesis.abstract %}
+  <dialog id="{{ thesis_id }}" class="thesis-dialog" aria-label="{{ member.thesis.title | escape }}">
+    <form method="dialog"><button class="thesis-close" aria-label="Close">&times;</button></form>
+    <h4>{{ member.thesis.title }}</h4>
+    {% if member.thesis.date %}
+      <p><strong>Submission Date:</strong> {{ member.thesis.date }}</p>
+    {% endif %}
+    <p><strong>Abstract:</strong></p>
+    {% assign paragraphs = member.thesis.abstract | strip | newline_to_br | split: '<br />' %}
+    {% for paragraph in paragraphs %}
+      <p>{{ paragraph | strip }}</p>
+    {% endfor %}
+  </dialog>
+{% endif %}

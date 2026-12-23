@@ -2,7 +2,7 @@
 layout: my_project
 title: Bayesian uncertainty quantification
 caption: Estimating missing higher order terms with Bayesian inference for neutron star equation of state.
-img: neutron_stars.png
+img: assets/img/projects/neutron_stars.png
 importance: 1
 category: past
 related_publications: true

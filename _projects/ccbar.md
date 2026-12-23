@@ -2,7 +2,7 @@
 layout: my_project
 title: Modifications of QCD splitting in QGP
 description:
-img: ccbar.png
+img: assets/img/projects/ccbar.png
 caption: Gluon splitting into charm-anti-charm pair inside a jet
 importance: 1
 category: past

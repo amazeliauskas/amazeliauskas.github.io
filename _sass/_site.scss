@@ -1,0 +1,136 @@
+/*******************************************************************************
+ * Site-specific adjustments on top of al-folio. Loaded last by assets/css/main.scss.
+ ******************************************************************************/
+@use "variables" as v;
+
+// Base text size; everything sized in rem (headings, menu, icons) follows it. 100% is the reader's own
+// browser setting (16px unless changed), which the theme would otherwise override with a fixed 16px.
+$text-size: 100%;
+$navbar-icon-size: 1.7rem; // social icons in the top bar
+
+html {
+  font-size: $text-size;
+}
+
+// Blue accent in light mode (the theme default is purple)
+:root {
+  --global-theme-color: #{v.$blue-color};
+  --global-hover-color: #{v.$blue-color};
+}
+
+strong,
+b {
+  font-weight: 500;
+}
+
+// The site title is bold, both as the home page heading and in the top bar of the other pages
+.home .post-title,
+.navbar .navbar-brand.title {
+  font-weight: 700 !important; // the top bar's `font-weight-lighter` class is !important
+}
+
+/* Top bar */
+
+.navbar.navbar-light .navbar-brand.social {
+  font-size: $navbar-icon-size;
+}
+
+// Icons as wide as their glyph, so that they sit evenly next to each other
+.social,
+blockquote {
+  --fa-width: auto;
+}
+
+@media (min-width: 576px) {
+  // Dropdown opens flush with its menu entry and reads from the left
+  .navbar .dropdown-menu {
+    left: 0;
+    right: auto;
+    text-align: left;
+  }
+}
+
+/* Home page sections */
+
+.home .profile h4 {
+  font-size: min(1.5rem, 23.5px); // keeps the name on one line under the photo
+}
+
+@media (max-width: 575.98px) {
+  // Text starts below the photo instead of behind it
+  .home .profile + .clearfix {
+    clear: both;
+  }
+}
+
+.home-section {
+  clear: both;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 2px solid color-mix(in srgb, var(--global-text-color) 22%, transparent);
+
+  > h2 {
+    font-size: 2.35rem;
+    margin-bottom: 1.25rem;
+
+    a {
+      color: inherit;
+
+      &:hover {
+        color: var(--global-theme-color);
+        text-decoration: none;
+      }
+    }
+  }
+}
+
+.post-teaser {
+  display: grid;
+  grid-template-columns: 20% 1fr;
+  gap: 0 1.25rem;
+  margin-bottom: 1.5rem;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  time {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 700;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 0.25rem;
+  }
+
+  p {
+    margin: 0.25rem 0 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .post-teaser {
+    grid-template-columns: 35% 1fr;
+  }
+}
+
+/* "Current" and "Past" headings of the projects and team pages */
+.projects h2.category {
+  color: var(--global-text-color-light);
+  border-bottom-width: 2px;
+  border-bottom-color: color-mix(in srgb, var(--global-text-color) 22%, transparent);
+}
+
+/* CV: no stray list marker next to the date badge of an entry */
+.cv .list-group-item:has(> .row) {
+  list-style: none;
+}

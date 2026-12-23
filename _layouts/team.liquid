@@ -1,0 +1,26 @@
+---
+layout: page
+---
+{% comment %} Group page: one project-style card per person, grouped by `display_status`. Data lives in the page front matter. {% endcomment %}
+<link rel="stylesheet" href="{{ '/assets/css/team.css' | relative_url | bust_file_cache }}">
+
+{% if page.thumbnail %}
+  {% include figure.liquid loading="eager" path=page.thumbnail class="img-fluid rounded" alt=page.caption caption=page.caption %}
+{% endif %}
+
+<div class="projects team">
+  {% for status in page.display_status %}
+    <a id="{{ status }}" href="#{{ status }}">
+      <h2 class="category">{{ status | capitalize }}</h2>
+    </a>
+    {% assign members = page.profiles | where: 'status', status | sort: 'importance' %}
+    <div class="team-grid">
+      {% for member in members %}
+        {% capture thesis_id %}thesis-{{ status }}-{{ forloop.index }}{% endcapture %}
+        {% include team_card.liquid %}
+      {% endfor %}
+    </div>
+  {% endfor %}
+</div>
+
+<script defer src="{{ '/assets/js/team.js' | relative_url | bust_file_cache }}"></script>

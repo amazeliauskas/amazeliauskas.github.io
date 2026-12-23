@@ -24,7 +24,7 @@ module Jekyll
     end
 
     def render(context)
-      author_id = context.registers[:site].config["inspirehep_id"]
+      author_id = context.registers[:site].data.dig("socials", "inspirehep_id")
       return "N/A" if author_id.nil?
 
       summary = summary_for(author_id, @exclude_self)
@@ -49,7 +49,7 @@ module Jekyll
     end
 
     # The citation-summary facet is only queryable by BAI, so resolve it from
-    # the numeric author id configured in _config.yml.
+    # the numeric author id configured in _data/socials.yml.
     def bai_for(author_id)
       return Bais[author_id] if Bais.key?(author_id)
 

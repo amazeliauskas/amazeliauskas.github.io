@@ -2,7 +2,7 @@
 caption: A memento from the times of in-person discussions
 date: "2020-07-29 08:00:00"
 description: Today is a publication day! Our companion papers just appeared on arXiv.
-layout: post
+layout: illustrated_post
 tags: CERN
 thumbnail: assets/img/posts/blackboard.jpg
 title: From discussion to publication

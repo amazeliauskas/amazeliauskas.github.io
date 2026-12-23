@@ -2,7 +2,7 @@
 layout: my_project
 title: QCD effective kinetic theory
 description:
-img: bottomup.png
+img: assets/img/projects/bottomup.png
 caption: Stages of bottom up thermalisation scenario
 importance: 8
 category: current

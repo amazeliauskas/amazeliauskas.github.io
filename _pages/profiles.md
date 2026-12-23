@@ -1,5 +1,5 @@
 ---
-layout: profiles
+layout: team
 permalink: /people/
 title: Team
 description:

@@ -2,7 +2,7 @@
 layout: my_project
 title: Origins of collectivity in few-body systems
 description:
-img: cold-atoms.png
+img: assets/img/projects/cold-atoms.png
 caption: Expansion of 10 Lithium atoms released from an elliptic trap
 importance: 4
 category: current

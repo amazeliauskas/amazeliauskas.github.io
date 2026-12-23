@@ -2,7 +2,7 @@
 layout: my_project
 title: Energy loss in small systems
 description:
-img: light-ions.png
+img: assets/img/projects/light-ions.png
 caption: Energy loss signals as a function of the system size
 importance: 3
 category: current

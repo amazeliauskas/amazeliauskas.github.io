@@ -2,7 +2,7 @@
 layout: my_project
 title: Universality of far-from-equilibrium dynamics
 description:
-img: universality.png
+img: assets/img/projects/universality.png
 caption: The early and late time attractors in nuclear collisions
 importance: 2
 category: current

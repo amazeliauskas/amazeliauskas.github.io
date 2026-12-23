@@ -2,7 +2,7 @@
 layout: my_project
 title: Hydro-kinetics of noise
 caption: Stochastic fluctuations in out-of-equilibrium systems
-img: hydro-kinetics.png
+img: assets/img/projects/hydro-kinetics.png
 importance: 3
 category: past
 related_publications: true

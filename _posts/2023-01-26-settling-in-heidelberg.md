@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: illustrated_post
 title: Settling in Heidelberg
 date: 2023-01-26 21:01:00
 description: It has been nearly four months since my start at Heidelberg as an Emmy Noether Group leader.

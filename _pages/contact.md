@@ -5,7 +5,6 @@ permalink: /contact/
 nav: true
 nav_order: 6
 map: true
-social: true
 ---
 
 **Address:**  
@@ -40,3 +39,8 @@ Germany
   ]
 }
 ```
+
+<div class="social">
+  <div class="contact-icons">{% social_links %}</div>
+  <div class="contact-note">{{ site.contact_note }}</div>
+</div>

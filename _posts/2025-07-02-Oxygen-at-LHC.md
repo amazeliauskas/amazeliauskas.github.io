@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: illustrated_post
 title: First Oxygen Ion collisions at LHC
 date: 2025-07-02 11:01:00
 description: July 2-5, 2025, I made a short but memorable trip to CERN, where—for the first time in its history—the LHC collided oxygen ions.
@@ -7,7 +7,6 @@ tags: CERN
 caption: Happy theorist at ALICE control center during OO run
 thumbnail: assets/img/posts/CERN2025/5.jpg
 images:
-  compare: true
   slider: true
 related_publications: true
 ---

@@ -2,7 +2,7 @@
 caption: National Student Academy (NMA) logo
 date: "2020-11-15 08:00:00"
 description: There are two pieces of news.
-layout: post
+layout: illustrated_post
 tags: outreach
 thumbnail: assets/img/posts/NMA.jpg
 title: Reaching out to students in Lithuania

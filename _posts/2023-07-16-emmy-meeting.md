@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: illustrated_post
 title: Emmy Noether meeting in Potsdam
 date: 2023-07-16 21:01:00
 description: I recently had the opportunity to participate in my first Emmy Noether Meeting, which took place from July 7th to 9th.

@@ -2,7 +2,7 @@
 layout: my_project
 title: Dynamical critical phenomena
 description:
-img: O4.png
+img: assets/img/projects/O4.png
 caption: Spontaneous symmetry breaking in O(4) potential
 importance: 5
 category: current

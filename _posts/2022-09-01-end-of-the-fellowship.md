@@ -2,7 +2,7 @@
 caption: "Near Rottalh\xFCtte at 2755m in the shadow of Jungfrau mountain"
 date: 2022-09-01 00:00:00
 description: After three exciting years, my tenure as a CERN fellow has come to an end.
-layout: post
+layout: illustrated_post
 tags: CERN
 thumbnail: assets/img/posts/hike.jpg
 title: End of the fellowship

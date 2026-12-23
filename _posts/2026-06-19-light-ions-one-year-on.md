@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: illustrated_post
 title: "Light ions: one year on"
 date: 2026-06-19 11:01:00
 description: A year after the first light-ion collisions at the LHC, I catch up on a whirlwind of developments in my group — new results, new papers, new people, and a workshop coming to Heidelberg.

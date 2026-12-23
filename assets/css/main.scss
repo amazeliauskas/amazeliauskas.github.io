@@ -1,74 +1,37 @@
 ---
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
+
 @charset "utf-8";
 
-// Dimensions
-$max-content-width: {{ site.max_width }};
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
 
-@import
-  "variables",
-  "themes",
-  "layout",
-  "base",
-  "distill",
-  "cv",
-  "tabs",
-  "typograms",
-  "font-awesome/fontawesome",
-  "font-awesome/brands",
-  "font-awesome/solid",
-  "font-awesome/regular",
-  "tabler-icons/tabler-icons.scss",
-  "tabler-icons/tabler-icons-filled.scss",
-  "tabler-icons/tabler-icons-outline.scss"
-;
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
 
-.thesis-zoom-trigger {
-  cursor: pointer;
-  color: inherit !important;
-  transition: all 0.2s ease;
-  padding: 2px 4px;
-  border-radius: 3px;
-  opacity: 0.8;
-}
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
 
-.thesis-zoom-trigger:hover {
-  color: inherit !important;
-  opacity: 0.8;
-  background: rgba(128,128,128,0.1);
-  padding: 2px 4px;
-  border-radius: 3px;
-}
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
 
-/* Modal content styling */
-.thesis-modal-content h4 {
-  margin-top: 0;
-  margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 2px solid var(--accent-color);
-}
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
 
-.thesis-modal-content strong {
-  color: var(--accent-color);
-}
-
-.thesis-modal-close:hover {
-  background-color: rgba(0,0,0,0.1) !important;
-  transform: scale(1.1);
-  transition: all 0.1s ease;
-}
-
-/* Responsive design */
-@media (max-width: 768px) {
-  .thesis-modal-content {
-    padding: 1.5rem !important;
-    margin: 10px;
-    width: 95% !important;
-  }
-  
-  .thesis-modal-close {
-    top: 5px !important;
-    right: 10px !important;
-  }
-}
+// Site-specific adjustments, loaded last so they win over the theme
+@use "site";

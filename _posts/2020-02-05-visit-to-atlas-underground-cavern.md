@@ -2,12 +2,11 @@
 caption: Happy theorist in front of ATLAS detector
 date: "2020-02-05 09:00:01"
 description: One of the privileges of working at CERN is the opportunity to see the particle experiments up close.
-layout: post
+layout: illustrated_post
 tags: CERN
 thumbnail: assets/img/posts/ATLAS_2020.jpg
 title: Visit to ATLAS underground cavern
 images:
-  compare: true
   slider: true
 ---
 

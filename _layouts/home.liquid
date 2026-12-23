@@ -1,0 +1,65 @@
+---
+layout: default
+---
+{% comment %}
+  Home page: like the theme's `about` layout, but with an entirely bold title, capitalized and
+  separated section headings, and illustrated latest posts.
+{% endcomment %}
+<div class="post home">
+  <header class="post-header">
+    <h1 class="post-title">{{ site.title }}</h1>
+  </header>
+
+  <article>
+    {% if page.profile %}
+      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
+        {% if page.profile.image %}
+          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+          {% if page.profile.image_circular %}
+            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
+          {% else %}
+            {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
+          {% endif %}
+          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3 }}px, (min-width: 576px) 30vw, 95vw{% endcapture %}
+          {%
+            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+            cache_bust=true
+          %}
+        {% endif %}
+        {% if page.profile.more_info %}
+          <div class="more-info">{{ page.profile.more_info }}</div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div class="clearfix">{{ content }}</div>
+
+    {% if page.announcements.enabled %}
+      <section class="home-section">
+        <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
+        {% include news.liquid limit=true %}
+      </section>
+    {% endif %}
+
+    {% if page.latest_posts.enabled %}
+      <section class="home-section">
+        <h2><a href="{{ '/blog/' | relative_url }}">Latest Posts</a></h2>
+        {% include post_teasers.liquid limit=page.latest_posts.limit %}
+      </section>
+    {% endif %}
+
+    {% if page.selected_papers %}
+      <section class="home-section">
+        <h2><a href="{{ '/publications/' | relative_url }}">Selected Publications</a></h2>
+        {% include selected_papers.liquid %}
+      </section>
+    {% endif %}
+
+    {% if page.social %}
+      <section class="home-section social">
+        <div class="contact-icons">{% social_links %}</div>
+        <div class="contact-note">{{ site.contact_note }}</div>
+      </section>
+    {% endif %}
+  </article>
+</div>

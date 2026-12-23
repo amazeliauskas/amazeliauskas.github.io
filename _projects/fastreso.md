@@ -2,7 +2,7 @@
 layout: my_project
 title: Hadron resonance decays
 description:
-img: decays.png
+img: assets/img/projects/decays.png
 caption: Resonance decay chain
 importance: 5
 category: current

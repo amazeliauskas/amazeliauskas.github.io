@@ -2,7 +2,7 @@
 layout: my_project
 title: Collectivity in hadron collisions
 description:
-img: collectivity.png
+img: assets/img/projects/collectivity.png
 caption: The system size and energy scale dependence of many-body phenomena
 importance: 1
 category: current

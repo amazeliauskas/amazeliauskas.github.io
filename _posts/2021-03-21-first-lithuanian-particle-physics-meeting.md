@@ -4,7 +4,7 @@ date: "2021-03-21 00:00:00"
 description:
   On the 9th of March over 30 Lithuanian scientists with interest in particle physics gathered virtually for the first Lithuanian Particle Physics Meeting
   (LPPM2021).
-layout: post
+layout: illustrated_post
 tags: LPPM
 thumbnail: assets/img/posts/LPPM_2021.png
 title: First Lithuanian Particle Physics Meeting
