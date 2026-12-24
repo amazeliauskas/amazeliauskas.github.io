@@ -1,0 +1,24 @@
+{% comment %}
+  The list of research themes on the home and research pages, with the three pillars figure centered below it,
+  unless `hide_figure` is set. The links point to the project sections from _data/pillars.yml.
+{% endcomment %}
+{% assign projects_url = '/projects/' | relative_url %}
+<div class="research-themes">
+  <ul>
+    <li class="pillar-emergence">
+      Mapping the system-size dependence of many-body phenomena across ion collisions at the LHC and cold-atom experiments to find the minimal
+      conditions under which <a href="{{ projects_url }}#emergence">collective behaviour</a> arises.
+    </li>
+    <li class="pillar-criticality">
+      Studying <a href="{{ projects_url }}#criticality">dynamical critical phenomena</a> in the QCD chiral crossover to identify direct experimental
+      signatures accessible in heavy-ion collisions.
+    </li>
+    <li class="pillar-universality">
+      Identifying <a href="{{ projects_url }}#universality">universal scaling laws</a> that govern the far-from-equilibrium evolution of many-body
+      systems independently of their microscopic details.
+    </li>
+  </ul>
+  {% unless include.hide_figure %}
+    {% include pillars_figure.liquid %}
+  {% endunless %}
+</div>

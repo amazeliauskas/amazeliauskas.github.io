@@ -5,74 +5,37 @@ permalink: /projects/
 description:
 nav: false
 nav_order: 1
-display_categories: [current, past]
-horizontal: false
 ---
 
-I am fascinated by the **far-from-equilibrium dynamics** and **thermalization processes** of strongly correlated systems.
-My primary research interest is in studying the hot, dense nuclear matter--**quark-gluon plasma**--produced in high-energy particle colliders such as the **Large Hadron Collider (LHC)** at CERN and the
-**Relativistic Heavy Ion Collider (RHIC)** at BNL.
-I have also worked on problems relevant for high-energy particle
-physics and neutron star physics.
-Recently, I have become interested in the remarkable similarities between non-equilibrium
-physics in nuclear collisions and **cold-atom experiments**.
-Therefore, I am actively collaborating with
-cold-atom experts to explore **interdisciplinary connections** between these two fields, which lie at opposite
-ends of the energy scale.
+My group studies how **collective many-body phenomena** emerge from microscopic interactions in systems far from equilibrium.
+We explore this in two complementary settings: **high-energy nuclear collisions**, which create short-lived droplets of quark-gluon plasma, and **ultracold quantum gases**, in which the number of atoms and the strength of their interactions can be controlled.
+To connect the underlying theory with experiments, we combine QCD kinetic theory, hydrodynamics, perturbative QCD and real-time simulations of field theories.
+Our research is organised around three interconnected themes:
 
-Below you can find more information about the research projects in my group.
+{% include research_pillars.liquid %}
 
-<!-- pages/projects.md -->
+<!-- Project cards, grouped by the `category` of the files in _projects/ -->
 <div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category | capitalize }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
+{% for pillar in site.data.pillars %}
+  <section class="pillar-{{ pillar.id }}">
+    <h2 id="{{ pillar.id }}" class="category">{{ pillar.title }}</h2>
+    <p class="pillar-question">{{ pillar.question }}</p>
+    {{ pillar.summary | markdownify }}
+    {% assign sorted_projects = site.projects | where: "category", pillar.id | sort: "importance" %}
+    <div class="row row-cols-1 row-cols-md-3">
+      {% for project in sorted_projects %}
+        {% include projects.liquid %}
+      {% endfor %}
     </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
-
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
+  </section>
+{% endfor %}
+  <section>
+    <h2 id="past" class="category">Past projects</h2>
+    {% assign sorted_projects = site.projects | where: "category", "past" | sort: "importance" %}
+    <div class="row row-cols-1 row-cols-md-3">
+      {% for project in sorted_projects %}
+        {% include projects.liquid %}
+      {% endfor %}
     </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
+  </section>
 </div>

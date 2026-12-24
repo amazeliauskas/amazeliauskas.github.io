@@ -1,5 +1,6 @@
 # CV in the RenderCV layout used by al-folio v1 (rendered by the al_folio_cv gem).
-# "Experience" is always rendered first; the other sections keep the order below.
+# "General Information", the summary and "Experience" are always rendered first; the other sections
+# keep the order below (see _includes/cv/render.liquid).
 cv:
   name: Aleksas Mazeliauskas
   label: Emmy Noether research group leader
@@ -47,6 +48,8 @@ cv:
         end_date: 2017
 
     General Information:
+      - label: Name
+        details: Aleksas Mazeliauskas
       - label: Pronunciation
         details: "[AH-lexas ma-zeh-LYOW-skas]"
       - label: IPA

@@ -1,0 +1,10 @@
+{% comment %} The three pillars figure. Pass `sizes` to override the default. {% endcomment %}
+{% assign figure_sizes = include.sizes | default: '(min-width: 768px) 420px, 95vw' %}
+{%
+  include figure.liquid
+  loading="eager"
+  path="assets/img/three_pillars.png"
+  class="img-fluid"
+  sizes=figure_sizes
+  alt="Three connected circles showing the research themes: emergence, criticality and universality"
+%}

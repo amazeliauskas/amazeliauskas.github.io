@@ -9,7 +9,7 @@ profile:
   image_circular: true # crops the image to make it circular
   more_info: >
     <div class="text-center" style="font-family: Roboto, sans-serif">
-      <h4><a href="/cv/" style="color: inherit">Dr. Aleksas Mazeliauskas</a></h4>
+      <h4><a href="/cv/" style="color: inherit">PD Dr. Aleksas Mazeliauskas</a></h4>
       <p>Group leader</p>
     </div>
 
@@ -32,28 +32,24 @@ latest_posts:
 > <i class="fas fa-quote-right"></i><br />
 > —&nbsp; Werner Heisenberg
 
-Hello, my name is Aleksas Mazeliauskas. I am a **theoretical physicist** working on **many-body phenomena** emerging from interactions of a small number of particles in **high-energy hadron collisions** and **ultracold quantum gases**.
+Hello, my name is Aleksas Mazeliauskas. I am a theoretical physicist studying how collective many-body phenomena emerge from microscopic interactions in high-energy nuclear collisions and ultracold quantum gases.
 
-Since 2022 I have been leading an **Emmy Noether Research Group** at the [Institute for Theoretical Physics](https://www.thphys.uni-heidelberg.de) at **Heidelberg University**. As of 2024, I am a **project leader** at the Collaborative Research Center [ISOQUANT](https://www.isoquant-heidelberg.de/).
+Since 2022 I have been leading an Emmy Noether Research Group at the [Institute for Theoretical Physics](https://www.thphys.uni-heidelberg.de) at Heidelberg University. Since 2024 I am also a project leader at the Collaborative Research Center [ISOQUANT](https://www.isoquant-heidelberg.de/).
 
-My group's research focuses on the microscopic understanding of the **emergent collective phenomena** in systems of **varying sizes** and at **varying energy scales**. I am especially interested in the question of **thermalisation** and **hydrodynamic behaviour** in isolated quantum systems.
+My group's research on strongly correlated systems is organised around three interconnected themes:
+
+{% include research_pillars.liquid hide_figure=true %}
 
 Check out my [research projects](/projects), [publications](/publications) and [profiles](/people) of my group members. See the [news announcements](/news) for open positions and [my blog](/blog) for occasional posts about my life as a researcher.
 
-<div class="d-flex flex-row mt-3 justify-content-center align-items-center">
-    <div class="col-sm mt-2 mt-md-0">
-    <a href="https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether">
-        {% include figure.liquid loading="eager" path="assets/img/emmy.jpg" class="img-fluid rounded z-depth-1" %}
-     </a>
-    </div>
-    <div class="col-sm mt-2 mt-md-0">
-    <a href="https://www.isoquant-heidelberg.de/">
-        {% include figure.liquid loading="eager" path="assets/img/isoquant.png" class="img-fluid rounded z-depth-1" %}
-        </a>
-    </div>
-    <div class="col-sm mt-2 mt-md-0">
-        <a href="https://www.uni-heidelberg.de/en">
-        {% include figure.liquid loading="eager" path="assets/img/hd_logo.png" class="img-fluid rounded z-depth-1" %}
-        </a>
-    </div>
+<div class="affiliation-logos">
+  <a href="https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/emmy-noether">
+    {% include figure.liquid loading="eager" path="assets/img/emmy.jpg" class="rounded z-depth-1" sizes="200px" alt="Emmy Noether Programme of the DFG" %}
+  </a>
+  <a href="https://www.isoquant-heidelberg.de/">
+    {% include figure.liquid loading="eager" path="assets/img/isoquant.png" class="rounded z-depth-1" sizes="200px" alt="ISOQUANT, SFB 1225" %}
+  </a>
+  <a href="https://www.uni-heidelberg.de/en">
+    {% include figure.liquid loading="eager" path="assets/img/hd_logo.png" class="rounded z-depth-1" sizes="200px" alt="Heidelberg University" %}
+  </a>
 </div>

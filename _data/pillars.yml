@@ -1,0 +1,38 @@
+# The project sections on the research page: title, question (subtitle) and summary (Markdown).
+# `id` is the `category` of the matching files in _projects/ and the anchor on /projects/.
+# The list of themes at the top of the home and research pages is in _includes/research_pillars.liquid.
+- id: emergence
+  title: Emergence
+  question: How does collective behaviour emerge in systems with few particles?
+  summary: >
+    The quark-gluon plasma created in collisions of heavy nuclei flows like a nearly perfect fluid. Surprisingly, signatures of
+    [collective flow](/projects/collectivity/) are seen in all hadronic collisions, down to proton-proton, and we use QCD kinetic theory
+    to study how thermalisation and hydrodynamisation depend on the system size. However, signals of energy loss in small systems had long
+    been missing. We proposed minimum-bias [oxygen-oxygen collisions](/projects/energy-loss/) as an ideal system to discover energy loss
+    with only about 10 participant nucleons, and the first light-ion data recorded at the LHC in 2025 agree with our predictions.
+    Experiments with [a few ultracold atoms](/projects/cold-atoms/) make it possible to study the emergence of many-body physics one atom
+    at a time. Elliptic flow has been observed with only ten atoms, and we are studying the minimal ingredients of such fluid-like behaviour.
+
+- id: criticality
+  title: Criticality
+  question: What are the signatures of dynamical critical phenomena?
+  summary: >
+    As the quark-gluon plasma cools, chiral symmetry is broken and pions emerge as the pseudo-Goldstone bosons. No direct dynamical
+    signature of this transition has been observed so far. We simulate the [real-time critical dynamics](/projects/chiral-dynamics/) of the
+    chiral transition and find that a rapid quench strongly amplifies low-momentum pions. This could explain why hydrodynamic models
+    systematically underpredict soft pions. To constrain the background, we are also studying
+    [hadron resonance decays](/projects/fastreso/) using the FastReso framework.
+
+- id: universality
+  title: Universality
+  question: What are the universal scaling laws of far-from-equilibrium evolution?
+  summary: >
+    Many far-from-equilibrium systems quickly lose memory of their initial conditions and converge to a common evolution, called an
+    attractor. We study two distinct classes of attractors, which correspond to the first and last stages of thermalisation in nuclear
+    collisions. Near a [non-thermal attractor](/projects/nonthermal-attractors/), the system is still far from equilibrium, but its
+    particle distribution keeps a fixed shape and only rescales in time with universal exponents. We introduced prescaling, a generalised
+    scaling that sets in even before this attractor is reached, and its predictions have since been confirmed in a cold-atom experiment.
+    On a [hydrodynamic attractor](/projects/hydro-attractors/), the energy density and pressure follow a universal curve that smoothly
+    joins viscous hydrodynamics once time is measured in units of the relaxation time. This explains why a fluid description works before
+    the system reaches local equilibrium. We also predicted that periodically driven ultracold gases settle onto a new, cyclic type of
+    hydrodynamic attractor, which could make attractors directly observable in the laboratory.
